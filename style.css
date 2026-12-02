@@ -68,6 +68,11 @@ span {
    align-items: center; 
    gap: 2.1rem; 
   }
+  .navbar a:hover{
+   transform: scale(1.035);
+   text-decoration: underline;
+
+  }
 .nav-link {
    color: var(--muted); 
    font-size: .92rem; 
@@ -92,14 +97,14 @@ h1, h2, h3 {
    letter-spacing: -.045em; 
   }
 .hero {
-   min-height: 100vh;
-    padding-top: 145px;
-     display: grid;
-      grid-template-columns: 1.05fr .95fr;
-       align-items: center;
-        gap: 6%; 
-        overflow: hidden; 
-      }
+  min-height: 100vh;
+  padding-top: 145px;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 6%; 
+  overflow: hidden; 
+}
 .hero-copy {
    position: relative; 
    z-index: 2; 
@@ -206,11 +211,12 @@ h1, h2, h3 {
    display: block; 
    object-fit: cover; 
    object-position: center 35%;
-   transition: all .6 ease;
+   transition: all .6s ease;
    }
-.image-frame:hover img{
-  transform: scale(1.035);
-  filter: saturate(1);
+   .image-frame:hover img {
+   transform: scale(1.035);
+   filter: saturate(1);
+   }
 .image-caption {
    display: flex; 
    justify-content: space-between; 
