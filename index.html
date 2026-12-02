@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of Prayas Chaulagain, a CSIT student learning web development and programming.">
+  <meta name="theme-color" content="#080b09">
+  <title>Prayas Chaulagain | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Prayas Chaulagain home">Prayas<span>.</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navbar">
+      <i class="bx bx-menu"></i>
+    </button>
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> CSIT STUDENT · ASPIRING DEVELOPER</p>
+        <h1>Building my path<br>in <span>technology.</span></h1>
+        <p class="hero-intro">Hi, I'm <strong>Prayas Chaulagain</strong>. I'm a first-semester BSc CSIT student exploring web development and programming, one project at a time.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <i class="bx bx-right-arrow-alt"></i></a>
+          <a class="button button-quiet" href="#contact">Get in touch</a>
+        </div>
+        <div class="social-row" aria-label="Social profiles">
+          <span>FIND ME</span>
+           <a href="#contact" aria-label="Social links available on request"><i class="bx bx-link"></i></a>
+          <span class="social-note">From my social profiles</span>
+          <div>
+            <a href="https://github.com/systematic-guy" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+            </div>
+           <div> 
+            <a href="https://www.linkedin.com/in/prayas-chaulagain-6605b742a/" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          </div>
+          <div>
+              <a href="https://x.com/PrayashEdu" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>  
+          </div>
+          
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="image-frame">
+          <img src="ramro.webp" alt="Photo ho muji">
+        </div>
+        <div class="image-caption"><span>01 / INTRODUCTION</span><span>KATHMANDU, NEPAL</span></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-topline">
+        <p class="eyebrow">02 / ABOUT ME</p>
+        <span class="about-topline-note">I AM PRAYAS CHAULAGAIN. </span>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-photo-wrap">
+          <div class="about-photo">
+            <img src="https.webp" alt="arko Photo ho muji">
+          </div>
+          <div class="photo-index">PRAYAS CHAULAGAIN <span>— KATHMANDU, NEPAL</span></div>
+          <div class="photo-accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="about-copy">
+          <p class="eyebrow">A LITTLE INTRODUCTION</p>
+          <h2>Curious by nature.<br><span>Hune Wala Programmer.</span></h2>
+          <p class="about-lead">I'm Prayas, a computer science student learning how to turn ideas into useful digital experiences.</p>
+          <p class="about-description">I'm currently pursuing my BSc CSIT and building a strong foundation in programming and web development. I enjoy understanding how things work, experimenting with code, and improving through hands-on practice. Right now, I'm focused on learning the fundamentals and creating projects that help me grow step by step.</p>
+          <a class="about-link" href="#skills">Explore what I'm learning <i class="bx bx-right-arrow-alt"></i></a>
+
+          <div class="about-facts">
+            <div><span>01</span><strong>BSc CSIT</strong><small>First semester</small></div>
+            <div><span>02</span><strong>Aadim National College</strong><small>Currently Studying</small></div>
+            <div><span>03</span><strong>Programming</strong><small>C / C++, HTML and CSS</small></div>
+            <div><span>04</span><strong>Languages</strong><small>Nepali & English</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2>My current <span>toolkit.</span></h2>
+        <p class="section-description">A work in progress. These are learning areas, not claims of professional-level expertise.</p>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon"><i class="bx bx-code-alt"></i></div><h3>HTML & CSS</h3><p>Building page structure, layouts, and responsive styling.</p><span class="skill-level">FOUNDATION IN PROGRESS</span></article>
+        <article class="skill-card"><div class="skill-icon"><i class="bx bx-terminal"></i></div><h3>C / C++</h3><p>Learning programming fundamentals, logic, and problem solving.</p><span class="skill-level">BEGINNER</span></article>
+        <article class="skill-card"><div class="skill-icon"><i class="bx bx-data"></i></div><h3>PHP</h3><p>Exploring server-side web development concepts.</p><span class="skill-level">LEARNING</span></article>
+        <article class="skill-card"><div class="skill-icon"><i class="bx bx-search-alt"></i></div><h3>SEO Basics</h3><p>Developing an understanding of keywords and on-page optimization.</p><span class="skill-level">EXPLORING</span></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Learning turns into <span>making.</span></h2>
+        <p class="section-description">This portfolio is an early step. More practical projects will be added as I complete them.</p>
+      </div>
+      <div class="project-placeholder">
+        <div class="project-number">01</div>
+        <div><p class="eyebrow">CURRENT PROJECT</p><h3>Personal Portfolio Website</h3><p>A responsive portfolio built with HTML, CSS, and JavaScript to introduce myself and document my learning journey.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        <span class="project-status"><i class="bx bx-check-circle"></i> Nearly Done</span>
+      </div>
+      <p class="honest-note"><i class="bx bx-info-circle"></i> I'll add more projects here as they are completed. No demo or repository links are listed until they exist.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">HAVE A QUESTION OR AN IDEA?</p>
+          <h2>Let's start a<br><span>conversation.</span></h2>
+          <p class="contact-copy">Interested in connecting, sharing an opportunity, or discussing a project? Send me a message.
+          </p>
+          <p>edu.prayash@gmail.com</p>
+        </div>
+        <a class="button button-primary" href="mailto:edu.prayash@gmail.com">Email me <i class="bx bx-envelope"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo" href="#home">Prayas<span>.</span></a>
+    <p>Designed and built by Prayas Chaulagain.</p>
+    <a href="#home" class="back-top">BACK TO TOP <i class="bx bx-up-arrow-alt"></i></a>
+  </footer>
+</body>
+</html>
